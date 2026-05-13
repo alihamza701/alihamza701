@@ -62,17 +62,6 @@ I'm an AI/ML enthusiast based in **Lahore, Pakistan**, passionate about building
 | [🖼️ Image Recognition Model](https://github.com/alihamza701/image-recognition-model) | CNN-based classifier distinguishing animals, birds, and vehicles (CIFAR-style) | CNN · PyTorch · Jupyter |
 | [💸 Shared Expenses Management System](https://github.com/alihamza701/Shared-Expenses-Management-System) | Console-based C++ system for tracking and splitting shared expenses | C++ · OOP |
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Ali Hamza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alihamza701&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alihamza701&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
