@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alihamzarasheed-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alihamzarasheed/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-alihamzarasheed-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/alihamzarasheed)
-[![GitHub](https://img.shields.io/badge/GitHub-alihamza701-181717?style=flat&logo=github&logoColor=white)](https://github.com/alihamza701)
+
 
 </div>
 
